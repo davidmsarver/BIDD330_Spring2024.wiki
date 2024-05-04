@@ -1,7 +1,7 @@
-Dave Sarver
-BIDD330 Spring 2024
-Homework 4
-https://github.com/davidmsarver/BIDD330_Spring2024/wiki/Homework-4
+Dave Sarver<br>
+BIDD330 Spring 2024<br>
+Homework 4<br>
+https://github.com/davidmsarver/BIDD330_Spring2024/wiki/Homework-4<br>
 
 INTRODUCTION
 This week we were introduced to intermediate Tableau design.  Guest speaker Mary Kelly presented a very thorough and well-built Tableau solution to the class for us to use as a guide in completing the homework assignment for the week.
