@@ -5,6 +5,7 @@ https://github.com/davidmsarver/BIDD330_Spring2024/wiki/Homework-5
 
 INTRODUCTION
 This week we were introduced to intermediate Power BI concepts.  
+
 INTERMEDIATE POWER BI
 Building the Power BI visualizations and measurements was a fun and challenging experience.  I feel like I have a good handle on the application interface, but I have some more work to do on using DAX and creating measurements.  I’m not sure that some of the data I’m representing is what was being asked for in the assignment, but the data appears to be valid nonetheless.
 
